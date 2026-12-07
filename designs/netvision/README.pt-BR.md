@@ -21,3 +21,5 @@ Requisitos — perfis de equipamentos, canais, relatórios de cobertura.
 **Objetivo de aprendizado** — Estimar cobertura Wi-Fi em uma planta fictícia.
 
 Usar apenas dados sintéticos e recursos próprios de laboratório. Registrar resultados após a validação.
+
+A importação recebe uma planta fictícia e sua escala. O módulo de geometria produz superfícies 2D/3D com materiais identificados. O módulo de rádio combina perfis de APs, canal e perdas por obstáculo. O relatório compara cenários com a mesma escala e registra as premissas. Um adaptador de rádio separado permite estudar outras tecnologias sem fio depois.

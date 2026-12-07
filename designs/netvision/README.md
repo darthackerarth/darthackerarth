@@ -21,3 +21,5 @@ Requirements — equipment profiles, channels, coverage reports.
 **Learning objective** — Estimate indoor Wi-Fi coverage from a fictional floor plan.
 
 Use synthetic data and owned lab resources. Record results after validation.
+
+The importer accepts a fictional floor plan and its scale. A geometry module produces 2D/3D surfaces with material labels. A radio module combines AP profiles, channel choices and obstacle losses. The report compares scenarios at the same scale and records assumptions. A separate radio adapter leaves room to study other wireless technologies later.

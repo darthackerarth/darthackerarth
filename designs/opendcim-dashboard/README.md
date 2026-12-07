@@ -21,3 +21,5 @@ Requirements — assets, IP inventory, topology, power budget.
 **Learning objective** — Summarize rack occupancy, power and available capacity.
 
 Use synthetic data and owned lab resources. Record results after validation. This design is original. Review the upstream license before incorporating any openDCIM component.
+
+The first proposed integration uses a read-only export with synthetic rack, server, switch and router records. Missing power readings remain unknown in the capacity calculation. The MIT license here covers the original design. Review upstream GPLv3 terms and attribution before distributing any upstream components. [openDCIM](https://github.com/opendcim/openDCIM/blob/master/README.md)
