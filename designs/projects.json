@@ -1,0 +1,128 @@
+[
+  {
+    "name": "enterprise-network-infrastructure",
+    "description": "Organize departments into VLANs and preserve connectivity after one uplink fails.",
+    "topics": [
+      "cisco",
+      "packet-tracer",
+      "networking"
+    ]
+  },
+  {
+    "name": "secure-multi-branch-network",
+    "description": "Connect two fictional branches while isolating public services.",
+    "topics": [
+      "wan",
+      "ipsec",
+      "ospf"
+    ]
+  },
+  {
+    "name": "netvision",
+    "description": "Estimate indoor Wi-Fi coverage from a fictional floor plan.",
+    "topics": [
+      "wifi",
+      "network-design",
+      "visualization"
+    ]
+  },
+  {
+    "name": "virtual-data-center-lab",
+    "description": "Separate compute, storage and recovery on a local hypervisor.",
+    "topics": [
+      "virtualization",
+      "proxmox",
+      "backup"
+    ]
+  },
+  {
+    "name": "enterprise-systems-administration",
+    "description": "Manage shared services and role-based access across two operating systems.",
+    "topics": [
+      "windows-server",
+      "linux",
+      "system-administration"
+    ]
+  },
+  {
+    "name": "data-center-monitoring-center",
+    "description": "Correlate availability and latency across lab services.",
+    "topics": [
+      "zabbix",
+      "prometheus",
+      "grafana"
+    ]
+  },
+  {
+    "name": "netwatch",
+    "description": "Track the health of an explicitly managed inventory.",
+    "topics": [
+      "python",
+      "monitoring",
+      "inventory"
+    ]
+  },
+  {
+    "name": "mini-soc-home-lab",
+    "description": "Trace a benign event from collection to analyst review.",
+    "topics": [
+      "wazuh",
+      "telemetry",
+      "logging"
+    ]
+  },
+  {
+    "name": "private-cloud-infrastructure",
+    "description": "Isolate locally provisioned workloads and their volumes.",
+    "topics": [
+      "private-cloud",
+      "storage",
+      "virtualization"
+    ]
+  },
+  {
+    "name": "secure-linux-server",
+    "description": "Maintain a small HTTPS service with recoverable configuration.",
+    "topics": [
+      "linux",
+      "nginx",
+      "hardening"
+    ]
+  },
+  {
+    "name": "active-directory-security-lab",
+    "description": "Review how group membership changes access and audit records.",
+    "topics": [
+      "active-directory",
+      "access-control",
+      "auditing"
+    ]
+  },
+  {
+    "name": "disaster-recovery-backup-lab",
+    "description": "Measure recovery against explicit service objectives.",
+    "topics": [
+      "backup",
+      "disaster-recovery",
+      "storage"
+    ]
+  },
+  {
+    "name": "infrastructure-automation",
+    "description": "Make provisioning and backup repeatable for a managed inventory.",
+    "topics": [
+      "ansible",
+      "powershell",
+      "python"
+    ]
+  },
+  {
+    "name": "opendcim-dashboard",
+    "description": "Summarize rack occupancy, power and available capacity.",
+    "topics": [
+      "dcim",
+      "capacity-planning",
+      "inventory"
+    ]
+  }
+]
