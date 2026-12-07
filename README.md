@@ -6,7 +6,7 @@
 
 **Networks · Data Centers · Systems Administration · Cybersecurity · Cloud · Automation · Development**
 
-I study Computer Networks at SENAI. I work on full stack development and technology projects at Space — Technology & Innovation.
+My name is Arthur Moreira da Silva. I study Computer Networks at SENAI. I work on full stack development and technology projects at Space — Technology & Innovation.
 
 ## Academic projects
 

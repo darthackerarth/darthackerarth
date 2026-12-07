@@ -6,7 +6,7 @@
 
 **Redes · Data Centers · Administração de Sistemas · Cibersegurança · Nuvem · Automação · Desenvolvimento**
 
-Estudo Redes de Computadores no SENAI. Trabalho com desenvolvimento full stack e projetos tecnológicos na Space — Technology & Innovation.
+Sou Arthur Moreira da Silva e estudo Redes de Computadores no SENAI. Trabalho com desenvolvimento full stack e projetos tecnológicos na Space — Technology & Innovation.
 
 ## Projetos acadêmicos
 
