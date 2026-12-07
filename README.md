@@ -1,49 +1,49 @@
-<h1 align="center"> Hey, I'm Arthur 👋</h1>
+[English](README.md) · [Português](README.pt-BR.md)
 
-<p align="center">
-  <b>Offensive Security • Bug Bounty Hunter • Developer</b><br>
-  <i>"I find your lack of reconnaissance disturbing."</i>
-</p>
+![Arthur Moreira — Network Engineering, Systems Administration, Data Centers, Cybersecurity, Cloud Computing](assets/banner.svg)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OS-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white">
-  <img src="https://img.shields.io/badge/Focus-IDOR%20%7C%20SQLi-red?style=flat-square">
-  <img src="https://img.shields.io/badge/Bug%20Bounty-Active-success?style=flat-square">
-</p>
+# Arthur Moreira
 
----
+**Networks · Data Centers · Systems Administration · Cybersecurity · Cloud · Automation · Development**
 
-### 🧠 About Me
+I study Computer Networks at SENAI. I work on full stack development and technology projects at Space — Technology & Innovation.
 
-- 🔴 Offensive Security & Bug Bounty Hunter
-- 🛠️ Building open-source recon & exploitation tooling
-- 🎯 Specialized in **IDOR**, **SQLi**, **SSRF**, **auth bypass**
-- 🐍 Python · 🐹 Go · 🐚 Bash
-- 📚 Always learning, always breaking, always reporting responsibly
+## Academic projects
 
----
+- **SENAI lab network rebuild · completed.** To make bench connections easier to trace, I installed keystones, organized horizontal cabling, labeled outlets and organized the access rack.
+- **Windows Server.** Identity services, IIS hosting and shared storage with AD DS, SMB, NTFS permissions and FSRM quotas.
+- **Azure.** An academic application and data services project using a VNet, subnets, a Windows VM, App Service, SQL, Functions and Blob Storage.
+- **Service operations.** Web server deployment and Cisco troubleshooting, including authorized console recovery.
 
-### ⚔️ Arsenal
+## Skills and education
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-</p>
+**Practice** · Structured cabling, Windows services, Azure, Cisco troubleshooting, full stack development, Python and Bash.
 
----
+**Studying** · TCP/IP, IPv4/subnetting, Ethernet, VLAN, switching, routing, DNS/DHCP, CCNA, NOC, Linux, virtualization and access control.
 
-### 🚀 Featured Projects
+<details>
+<summary>Technical coursework and languages</summary>
 
-#### 🌑 [DarthRecon](https://github.com/SEU-USER/darthrecon)
-> Automated recon pipeline focused on **IDOR** & **SQLi**.
-> Subdomain enum → URL collection → parameter extraction → candidate separation → sqlmap.
+SENAI · Technical program in Computer Networks, in progress. Network architecture and IoT, basic electrical principles, Arduino/C++, operating systems, virtualization, requirements and logic.
 
-```bash
-git clone https://github.com/SEU-USER/darthrecon.git
-cd darthrecon && chmod +x darthrecon.py
-sudo cp darthrecon.py /usr/local/bin/darthrecon
-darthrecon -d scope.txt
+Native Portuguese · C2 English · Intermediate French · Basic German and Russian.
+
+</details>
+
+## Engineering roadmap
+
+I’m starting with network segmentation in NetLab. The virtualization lab then supplies the services for monitoring and restore exercises. Each design has an acceptance scenario.
+
+[NetLab](designs/enterprise-network-infrastructure/README.md) · [Virtual data center](designs/virtual-data-center-lab/README.md) · [All designs](designs/README.md)
+
+![Illustrative terminal showing study areas](assets/terminal.svg)
+
+## GitHub activity
+
+At the initial review, GitHub identified Python as the primary language in 2 of 3 public repositories. The profile repository had 2 commits on main. [Baseline history](https://github.com/darthackerarth/darthackerarth/commits/c4d1b9e2b641f8c7904496ffa367662ec2e310ef/) · [GitHub contribution graph](https://github.com/darthackerarth#js-contribution-activity)
+
+![GitHub primary language at initial review: Python 2, unclassified 1](assets/languages.svg)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/arthur-moreira-99abb43b9) · [GitHub](https://github.com/darthackerarth)
