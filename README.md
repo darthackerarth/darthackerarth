@@ -64,6 +64,10 @@ The academic work above shows my current infrastructure practice. The public rep
 
 ## GitHub activity
 
+![Python bytes reported by GitHub, 62,592 in IDORTrooper and 20,031 in DarthRecon](assets/github-languages.svg)
+
+GitHub Linguist reported Python as the only language in both public project repositories on December 12, 2026. The bars compare source bytes across those two repositories.
+
 GitHub maintains the contribution calendar and activity history on my profile. [Contribution activity](https://github.com/darthackerarth#js-contribution-activity) · [Public repositories](https://github.com/darthackerarth?tab=repositories)
 
 ## Contact
