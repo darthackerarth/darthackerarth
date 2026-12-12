@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+<rect width="390" height="110" rx="16" fill="#10274d"/><rect x="410" width="390" height="110" rx="16" fill="#261b4b"/>
+<path d="M22 24V84M432 24V84" stroke="#43ddff" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui,sans-serif" fill="#ffffff" font-size="27" font-weight="700">
+<text x="40" y="50">IDORTrooper</text><text x="450" y="50">DarthRecon</text></g>
+<g font-family="monospace" fill="#c3ddff" font-size="20"><text x="40" y="82">Python / V1</text><text x="450" y="82">Python / Proof of concept</text></g></svg>
