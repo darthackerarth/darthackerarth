@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="98" viewBox="0 0 800 98">
+<rect width="800" height="98" rx="16" fill="#10274d"/>
+<path d="M102 32H698" stroke="#537ca9" stroke-width="3"/>
+<circle cx="102" cy="32" r="10" fill="#43ddff"/><circle cx="400" cy="32" r="10" fill="#ae96ff"/><circle cx="698" cy="32" r="10" fill="#62e1b2"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" fill="#ffffff" font-size="23"><text x="102" y="73">SENAI + CCNA</text><text x="400" y="73">Infrastructure labs</text><text x="698" y="73">Data centers</text></g></svg>
