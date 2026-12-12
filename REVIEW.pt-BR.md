@@ -18,3 +18,10 @@ A revisão foi estática. Os demais projetos da conta foram avaliados separadame
 ## Ordem sugerida para fixação
 
 Após documentar entregáveis verificáveis, priorizar `network-engineering-labs`, `enterprise-network-infrastructure`, `windows-server-enterprise-lab`, `azure-cloud-infrastructure`, `linux-server-infrastructure` e `data-center-network-lab`. Até lá, os repositórios públicos atuais podem ocupar parte dos espaços. Evitar fixar repositórios que contenham somente planejamento.
+
+## Verificações e limitações
+
+- Os dois READMEs passaram por conversão local em GitHub Flavored Markdown. Foram verificados os caminhos relativos, a sintaxe XML dos SVGs e padrões comuns de segredos nos arquivos novos.
+- Os dados de linguagem foram obtidos pela API de linguagens do GitHub. O gráfico é um retrato datado em bytes e o calendário de contribuições permanece atualizado no GitHub.
+- O LinkedIn devolveu HTTP 999 ao cliente automatizado. O link segue o endereço fornecido.
+- A criação de repositórios pela integração retornou HTTP 403. As 14 bases foram preparadas localmente, com critérios de aceite, tópicos e marcos de planejamento.
