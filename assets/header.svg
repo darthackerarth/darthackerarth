@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250">
+<defs>
+  <linearGradient id="bg"><stop stop-color="#07142e"/><stop offset="1" stop-color="#143b8a"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#81acff" opacity=".16"/></pattern>
+</defs>
+<rect width="800" height="250" rx="24" fill="url(#bg)"/>
+<rect width="800" height="250" rx="24" fill="url(#grid)"/>
+<path d="M515 125H566L630 56L730 96M566 125L630 194L730 154M630 56L730 154M630 194L730 96" fill="none" stroke="#53e4ff" stroke-width="2" opacity=".75"/>
+<g stroke="#b0f5ff" stroke-width="2">
+<circle cx="566" cy="125" r="9" fill="#1cc9ec"/><circle cx="630" cy="56" r="8" fill="#8657e6"/>
+<circle cx="630" cy="194" r="8" fill="#8657e6"/><circle cx="730" cy="96" r="6" fill="#43cfaa"/>
+<circle cx="730" cy="154" r="6" fill="#43cfaa"/>
+</g>
+<text x="42" y="105" fill="#ffffff" font-family="system-ui,sans-serif" font-size="57" font-weight="750">Arthur Moreira</text>
+<g fill="#c3e9ff" font-family="system-ui,sans-serif" font-size="24">
+<text x="44" y="151">Network Engineering · Cybersecurity</text>
+<text x="44" y="185">Cloud Computing · Systems Administration</text>
+</g><path d="M44 213H168" stroke="#53e4ff" stroke-width="4" stroke-linecap="round"/></svg>
