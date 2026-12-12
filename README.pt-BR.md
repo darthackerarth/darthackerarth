@@ -64,6 +64,10 @@ As atividades acadêmicas acima mostram minha prática atual em infraestrutura. 
 
 ## Atividade no GitHub
 
+![Bytes de Python reportados pelo GitHub, 62.592 no IDORTrooper e 20.031 no DarthRecon](assets/github-languages.svg)
+
+Em 12 de dezembro de 2026, o GitHub Linguist identificou Python como a única linguagem nos dois repositórios públicos de projetos. As barras comparam bytes de código entre os dois repositórios.
+
 O GitHub mantém o calendário de contribuições e o histórico de atividade no meu perfil. [Atividade de contribuição](https://github.com/darthackerarth#js-contribution-activity) · [Repositórios públicos](https://github.com/darthackerarth?tab=repositories)
 
 ## Contato
